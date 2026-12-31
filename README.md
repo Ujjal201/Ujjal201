@@ -26,6 +26,7 @@ My focus is on reliable data preparation, meaningful KPIs and interactive report
 | Project | Business question | Tech stack |
 |:---|:---|:---|
 | [Credit Card Risk & Default Analytics](https://github.com/Ujjal201/Credit-Card-Risk-Analytics) | Which historical repayment patterns are associated with default? AI-assisted case study, in progress. | Python · SQLite · Scikit-learn |
+| [African Pharma Commercial & Operations Analytics](https://github.com/Ujjal201/African-Pharma-Commercial-Analytics) | How can commercial teams monitor sales, marketing, inventory and forecast scenarios? Simulated case study. | Power BI · DAX · Data modelling |
 | [Supply Chain & Business Insights](https://github.com/Ujjal201/Supply-Chain-Business-Insights-Dashboard-) | How can leaders track revenue, inventory, logistics and delivery performance together? | Power BI · SQL · Excel |
 | [AtliQ Business Insights 360](https://github.com/Ujjal201/AtliQ-Business-Insights-360) | How can finance, sales, marketing and supply-chain reporting be connected? | Power BI · MySQL · DAX |
 | [UrbanThreads AdTech Simulation](https://github.com/Ujjal201/UrbanThreads-Programmatic-AdTech-Role-Simulation) | Where are the conversion and measurement gaps in a customer funnel? | SQL · Python · Funnel analytics |
